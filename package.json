@@ -1,0 +1,10 @@
+{
+  "name": "shopify-tcg-platform-case-study",
+  "private": true,
+  "type": "module",
+  "description": "Code samples for the Shopify TCG platform case study. No dependencies: runs on Node's built-in test runner.",
+  "engines": { "node": ">=23.6" },
+  "scripts": {
+    "test": "node --test \"samples/**/*.test.ts\""
+  }
+}
